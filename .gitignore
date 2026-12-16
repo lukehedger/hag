@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.hag/
+.env
+.env.*
+test-results/
+playwright-report/
